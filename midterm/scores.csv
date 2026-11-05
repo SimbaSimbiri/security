@@ -1,0 +1,49 @@
+question,part,kind,points,max,transcript,ocr_read,key,comment,graded_from
+1,1a,short,0.5,1,Slacks Chats rescurce server,Slacks Chats rescure server,,"Slack chat server, loosely the channel; imprecise.",image
+1,1b,short,1,1,Slacks Chat's resource server Integrity,Integrity,,Full credit,ocr text
+1,1c,short,0.5,1,Malicious attacker can,Malicieus attacker can,,Malicious attacker but no motive stated.,image
+1,1d,short,1,1,Slacks owner credentrals,Slacks auner credentrals,,Full credit,image
+2,2a,short,0.5,1,roots CA,CA rouls,,"Root CAs named, but who ships them missing.",image
+2,2b,short,0.5,1,root servers certgrate; Route origin validation,root servers centrate; Route orden,,Root servers' certificate; not a root zone key built into resolver.,image
+2,2c,short,1,1,"regional address authorities e.g. IANA, ICANN","regranal address authorities dig IANA, ICANN",,Full credit,image
+3,3,choice,3,3,,B,B,,image analysis
+4,4a,short,2,2,Using personally identifiable info and passwords disregards the owners autonomy,• Vong pererally itery able info and. paswan disregards the auners autorery,,Full credit,image
+4,4b,short,1,2,beneficial research can improve the Internet access for customers. If benefits outweighs privacy risk then its a valid reuse case,berpical resten con inpave the interne arts for customps. If benefits outivesgins privary nik then is a valid reuse case,,Benefit only; no low-risk reasoning.,image
+5,5,choice,4,4,,ABD,ABD,,image analysis
+6,6,free,2,4,Mallory can present a self signed certificate that encrypts traffic to him before reaching the server if user accepts it. A user must not accept certificates not trusted by root CA / that a browser warns,Mallay con present a ser santa criterare 1ran anarypt to before reaching tire serger d user arcepto i tr A use him arcept celtipirales not trusted by root (A /that a browser,,Self-signed cert framing; defense not out-of-band fingerprint check.,image
+7,7a,short,2,2,- Domain name - SNI - IP address,- Domain nore - SNI - IP address [outside box] e rainted to,,Full credit,ocr text
+7,7b,short,2,2,"1) I added the certificate to the list of trusted root CA in my device 2) Can drop traffic, can pose as a legitimate website while everything is encrypted to","1) added The congrate Fo dre lot of trusted root CA in an drop traffic, can pose as ar 2) Can eatrat, wehile while everying i",,Full credit,image
+8,8a,yes_no,1,1,,no,no,,image analysis
+8,8b,free,1.5,2,"If she needs to revoke her secret pair (pk,sk) then all her previous senders would not be updated of the change and an attacker can use that to his advantage [outside box] attacker / redirect traffic","If she need to revoker her secret pairl ple,sk) then all her previous senders would not be upnaled an attacker can we that te bid the change ard advantage [outside box] altater/ redsioct tray fie",,"Answers No; revocation focus, vague redirect-traffic attack.",image
+9,9a,short,1,1,A,,,Full credit,image
+9,9b,short,1,1,B,B,,Full credit,ocr text
+9,9c,short,1,1,C,,,Full credit,image
+9,9d,short,1,1,D,,,Full credit,image
+10,10,choice,3,3,,CE,CE,,image analysis
+11,11a,free,1.5,1.5,The app will have access to unlimited scope so not just the transactions but also actions like sending $ withdrawing,"- The app wil have accers to unlimited, the transactor but alo arts he sendings headin",,Full credit,image
+11,11b,short,0.5,0.5,Budgeting App Read Transactional data,Budgetng App,,Full credit,ocr text
+11,11c,short,0.5,0.5,Budgeting App Read Transactional data,Read,,Full credit,ocr text
+11,11d,short,0.5,0.5,Transactional data,Transactional data,,Full credit,ocr text
+12,12a,yes_no,1,1,,yes,yes,,image analysis
+12,12b,free,1,3,It's hard to distinguish legitimate from spoofed traffic hence actual users traffic may be denied entry,His hard to distinguich legitimate fram spagged taffe hence alval wers traffre may be denied -erm,,Only false positives; no firewall resource exhaustion.,image
+13,13,free,3.5,4,"- Attacker can reflect and amplify many IP address to connect to server, this can cause DOS when either Network, Transport (UDP), or server memory state is overwhelmed. - Don't assign space unless a connection returns a valid SYN ACK cookie. This prevent the server from waiting to connect to a false IP address","to ronnect - Aratarker can glad and bushen either Nehuck, Transt (USP), to seiver, this can caure Dos or server meman state is overwhelmed - Dant assren spore unless [outside box] connecten retums a vallo syN ACk cookie This prevent the server from waiting to comment ta a false lp andress",,"Exploit somewhat muddled, memory overwhelm mentioned.",image
+14,14,choice,2,2,,B,B,,image analysis
+15,15,free,3,3,- Drop the traffic - Can redirect it - Perform a man in the middle attack eg maliciously change the data received,- Prop the traffic - Can redirect it - Pelfam a man in the middle attack era maliciously change th,,Full credit,ocr text
+16,16,free,1,4,AS 15169 could announce the path maliciously before it was signed immediately by AS160 or by a cooperating malicious AS100 with shorter route path. The false shorter edge is prevented because there is no chain of trust directly from AS 100 to,-AS 15169 could announre the path before it wus signes inmensaly by Asl6d of by a coopera alicious win shorter route pam. - The jaise shorter eage is prevented berouie there is no [outside box] 160-174-,,Misses removing 174 and reusing 160's signature.,image
+17,17,choice,3,3,,ADE,ADE,,image analysis
+18,18,free,2,3,"Operating System shell injection - confusing data as code
+dir => rm -rf that would delete everything in the directory","Operatng System Shell injection - confusing data as code dir → rm.=ry that wald delpie panging in the duerty [outside box] run_shell (""1s """,,No separator; rm -rf only.,image
+19,19a,choice,1,1,,B,B,,image analysis
+19,19b,free,2,2,Because the script injected into the html by the server is seen as executable and belonging to the websites DOM. Hence from same origin,into the heml by the server Berause the script injected is seen as executable and belongig to the websies DoM. Hence from carre titain,,Full credit,image
+20,20a,free,1.5,1.5,CSRF attack - a cross site request forgery which uses your login cookies to authenticate requests made to the bank as you,reavest forgery which USes OSRF altock- a cross site your login cookles to averentiare requests made to tre bank as you,,Full credit,ocr text
+20,20b,short,1.5,1.5,Anti CSRF tokens + Samesite = Lax or Strict policies,Anti CSRF tokers i Samestte= Lax or Strict policies,,Full credit,ocr text
+21,21,free,2,3,- Browser stores cookie id as identifiable information that the same tracker uses to identify you. There could also be redirection between NYTimes and Walmart that appends uid from NYTimes to the redirect URL to walmart,- Brauser stores cookie as identifiable infernamen la artic appenis uld fram Nytres to the redirect URL to walmort,,Cookie ID stated; automatic sending and Referer linking unclear.,image
+22,22a,yes_no,1,1,,yes,yes,,image analysis
+22,22b,free,2,2,"By using browser fingerprinting - Graphics card, browser extensions, Language, Timezone, Javascript execution timings etc","By wing beans fingerpring- dispers on, brain extenses. Language, Tirezone, Jarascript execution tonings ete",,Full credit,ocr text
+23,23,choice,3,3,,BDE,BDE,,image analysis
+24,24,free,2.5,3,R R A A,"¡message 3 carries:"" R root server R stub resolver (your laptop) local recursive resolver .com TLD server Imessage 7 carries message 8 curries. authoritative server for foo.com",,Box lines extend oddly beyond stub-resolver link; imprecise.,image
+25,25a,free,0.5,1.5,Cache poisoning - the response to google would now default to going through the attackers false DNS cached in local resolver [box] False DNS response e.g. I.P. address 60.40.x.x,Cache poisoning -The respons,,"partial credit (2026-11-05): the poisoning or enumeration idea, without the ID reasoning",image
+25,25b,free,0.75,1.5,False DNS response e.g. I.P. address 60.40..x.x. Cache poisoning - the response to google would now default to going through the attackers false,"The recursive resolver's cache entry for google.com has just expired google.com? txid = 0x3a7f authoritative google.com? for google.com stub resolver resolver local recursive 142.250.x.x (txid Ox3a7f) hat the attacker sends: False DNS respanse off-path attacker iP-g 1.P. adeless 60,40. -X.x",,No count of forged replies.,image
+26,26a,short,0.5,0.5,10 7,,,completion credit,
+26,26b,short,0.5,0.5,10 7,,,completion credit,
+27,27,free,1,1,a) Debates b) 2 sessions of class would be better than 3hrs. Attention span doesn't last that long,"a) Debates bl a sessions of doss cala le batter man 3hrs, Aldention spon doesul lot that long",,completion credit,
