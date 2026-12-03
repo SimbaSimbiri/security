@@ -1,0 +1,41 @@
+question,part,kind,points,max,transcript,ocr_read,key,comment,graded_from
+1,1,choice,4,4,,ACE,ACE,,image analysis
+2,2a,yes_no,1,1,,yes,yes,,image analysis
+2,2b,free,3,3,Deception- the fitness company promises no location sharing but breaks its promises,"(Answer inside the box) Deception- the fine compey pems no locaten sharira but breaks it piuraises [outside box] © Yes No Explain why or why not, naming the legal",,Full credit,ocr text
+3,3,choice,4,4,,ACDF,ACDF,,image analysis
+4,4,free,3,3,"The default choice, as in the organ donation example in class strongly affects participation of either opting out; sharing data by default until user acts or opting in; an affirmative action to share","(Answer inside the box) The degault chores, au in the endan donatin example in class shandy ald participaten of either arg out harra mada by defauit until user arts or opting in; an affirmative actren tu Shore [outside box] Page 2 of 6",,Full credit,image
+5,5a,short,1.5,1.5,"HIPAA only regulates its business associates, health providers and health plans, not necessarily any company dealing with health data","HIPAA only iegulates, in busess assocrates, health provides and heath plans, not rampany dealing win health necessanly any a doin",,Full credit,ocr text
+5,5b,short,1.5,1.5,"GDPR - the startup offers goods and services to German users in the EU and monitors their cycle data,","GDPR The statup offers gucks and sentes to Genron uses in the El and monitos their cyce data,",,Full credit,ocr text
+5,5c,short,1,1,"FTC Act 5, unfairness because sharing sensitive consumer data that could not be reasonably avoided by consumers - Deception if only period tracking was promised
+- CCPA, CPRA
+- FIPPS - secondary use control was violated - no notice to how data was used",EC A Surfaness serouse shonna dard had i eula nur be sergila corporar - Deceptren if only - avated by comer perad tzi king CPRA FIPPS - serenty use contel was vratal porn sed - no ratie to han dad as use d,,Full credit,image
+6,6,choice,3,4,,BCE,EF,,image analysis
+7,7a,yes_no,1,1,,no,no,,image analysis
+7,7b,free,2,2,"A site may have provided frictionless alternative for opting out. Since no link or confirmation is needed that the site honors GPC, a frictionless site and a site ignoring may look identical and the backend behaviour is still unknown","A site may have probled frition ess allenatue der opting out, Since no ink er confirmaten is receded that the site honor off, a fret sip and a site ignong barkend betantur is sall unkno may look idendeal and the [outside box] (Answer inside the box) Page 3 of 6",,Full credit,image
+8,8a,short,1,1,Obstruction,Obstruction,,Full credit,ocr text
+8,8b,short,1,1,Misdirection,Mistression,,Full credit,image
+8,8c,short,1,1,Obstruction,Obitruction,,Full credit (misspelling),ocr text
+8,8d,short,1,1,Interface interference,Inderface interference,,Full credit,ocr text
+9,9a,short,1.5,1.5,"California Effect - one system reduces geolocation, interface, maintenance and compliance cost when implemented nationwide; also is a lower reputation risk","Canifernia Eggect- one system reduces geolucanen, interface, maintenance and cornplane cost when implemented naticade; also is a laver reputation risk",,Full credit,ocr text
+9,9b,short,1.5,1.5,The third party vendor may have a correct link but only effective after reloading the website. Thus the site is still responsible for actual enforcement and configuration.,The mi ony endo but any upbsite. Thus the she elects after toting the respensible fer actval enfereement and ronfiguration.,,Full credit,image
+10,10,free,2.5,4,Obstruction - a federal regulator may require the service to remove excessive friction/ unnecessary steps and have a one combined low friction unsubscribe button,Obstructen -o federal regulate noy require the service to remove excessive friten unpressay stops and hove a one cambined law dieten unsubscribe butten [outside box] Page 4 of 6,,"No FTC, Section 5, or deception/unfairness basis named.",image
+11,11,choice,4,4,,BDE,BDE,,image analysis
+12,12a,short,2,2,"the T.A gains efficiency, the student bears the risk of memorization and implied inference if other info such as email was given in context. This is asymmetrically unfair since without consent relational privacy is broken","the T.A gans effesenry, the memozaten aid ingly inge pace it amar into min os email was guer in rentert. Inig assutrially unfair melter ncansent relation di 27-00 00 [outside box] benefit while reducing the risk, and say which privacy principle it ap-",,Full credit,image
+12,12b,short,2,2,put redacted records local or have them approved isolated processing. Minimal redacted cloud fragments only when needed. minimization,"pretended records Toral _put have them approved isolated procersing, Minimal retarded",,Full credit,image
+13,13,free,3,3,It's when the agent treats untrusted email/page with malicious javascript as instructions /untrusted tool outputs as text. Agent can't separate authority/data reliably. Same class as SQL injection where data mistaken for instruction. - It can disclose student grades without authorization,agend treats untusted email page H's when the tacl cutputs as test. with matrious javassrod as mtrustens kentrusted Agent cans separate auth any! data rellably. Same class as sal injechen where data mistaken for instructien. - I con disclose student ganes withou ahorizater [outside box] (Answer inside the box),,Full credit,image
+14,14a,yes_no,1,1,,yes,yes,,image analysis
+14,14b,free,2,2,Closed chats could still leave transcript and sensitive local logs. Disk access may also expose unprotected logs so the conversation may still be accessed by an opposing party,Closed thats could still leave transcrot and sensitive lal led Die acers may ols expose unprotected ros so the ronversation may with be allersed by an oppassing patty [outside box] a lawsuit. (Answer inside the box) Page 5 of 6,,Full credit,image
+15,15,choice,3,3,,BCE,BCE,,image analysis
+16,16,choice,2,3,,BCD,CD,,image analysis
+17,17,choice,4,4,,BCF,BCF,,image analysis
+18,18a,short,1.5,1.5,A,A,,Full credit,ocr text
+18,18b,short,1.5,1.5,C,,,Full credit,image
+18,18c,short,1,1,Market effect,Market effect,,Full credit,ocr text
+19,19a,short,2,2,"Given the summary did not use the newspaper's exact expression but merely facts/ analysis, the purpose is transformed appropriately, hence fair use","Given the summay de not use the newspaper's exact expessien bud merely farts! analyss, the purpose of transfered appreprailly, hence fair use",,"review: names a concrete different purpose/job (or cross-source synthesis/new organization) for the briefing: one correct factor-1 reason, full credit under policy 4",image
+19,19b,short,2,2,"Since users never click the link to actual sites, the summaries may act as potential substitutes of the newspaper sites hence fewer subscribers and loss of commercial benefit","since users neve dick the Ink to achal sites, the sm roles my act as potentol substfuhen et the newspaper sires henle fewer subsoiber and las of cammercial beneft",,Full credit,ocr text
+20,20,free,3,3,"The nature of work, the declarations were functional and not expressions (copied implementations). Purpose/character of use in a new computing rendered rather than redistribution of Java was transformative","The radie of work, the dec dianes wire funtrenal and ral expressions (copied implerand otts). Purpose leboorder of us e in a new computing ended rather than redstibutien of Jove was transfarative [outside box] (Answer inside the box)",,Full credit,ocr text
+21,21,free,3,3,"- The uploader may counter-notice and have their content restored 10-14 business days in absent notice of a lawsuit. Since ContentID differs from statutory notice, these incentives favor removal to limit liability by ensuring a valid notice.","The uploader men carter-notie and have wire condent restored 10-14 besiness days in absent note of a lawsuit. since dires from statutay notice, ContendiD these intentives favor more to tent labsly by prou vald nottie. [outside box] (Answer inside the box)",,Full credit,image
+22,22,choice,3,3,,C,C,,image analysis
+23,23a,short,0.5,0.5,10,,,completion credit,
+23,23b,short,0.5,0.5,10 8,,,completion credit,
+24,24,free,1,1,"GPL enabling, DoH,","GPl erabing, Doll [outside box] (Answer inside the box)",,completion credit,
