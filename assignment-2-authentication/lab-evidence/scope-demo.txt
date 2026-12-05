@@ -1,0 +1,2 @@
+Security API lab: fine-grained PAT permission boundary.
+This file is intentionally harmless and contains no credentials.

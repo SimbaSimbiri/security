@@ -1,0 +1,26 @@
+# Network data: full captures and analysis outputs remain local.
+*.pcap
+*.pcapng
+!/dns.pcap
+local-captures/
+analysis/
+
+# Capture walkthrough and intermediate working material stay local.
+/docs/capture-protocol.md
+
+# Python environment and caches.
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.coverage
+
+# Local configuration, editors and OS metadata.
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

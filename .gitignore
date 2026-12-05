@@ -1,11 +1,27 @@
-# CA and server private keys, local machine-specific trust and session secrets
+# Local certificate authority/private keys and TLS session material
 certs/
 *.keylog
 *.keys
 __pycache__/
 *.pyc
-# Captures are REQUIRED and deliberately NOT ignored
-# Keep http.pcap and https.pcap in your private submission repository
-# Generated local evidence is supplementary to the required report
+
+# Locally generated evidence not included in the PKI report
 evidence-extract.md
 
+# Working migration utility (not coursework)
+/.migration-local/
+
+# Python environments and local editor state
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Full exploratory captures remain outside the submitted packet evidence
+*.pcapng
