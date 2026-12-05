@@ -1,0 +1,25 @@
+# Live credentials and private environment state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local evidence transcripts: paste reviewed, redacted text into auth-report.md
+/evidence/*.txt
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+*.py[cod]
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,256 @@
+hostname,owning_company,party,verification_source,purpose_or_notes
+www.google.com,Google/Alphabet,third,https://about.google/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+www.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+nytimes.map.fastly.net,Fastly,first,https://www.fastly.com/,Attribution grouped under parent; service/legacy label: Fastly (NYTimes CDN). Fastly CDN; NYTimes map prefix strongly suggests first-party NYTimes content; NYTimes-delegated Fastly hostname; first-party role but hosting company is Fastly
+g1.nyt.com,The New York Times Company,first,https://www.nytco.com/,
+www.datadoghq-browser-agent.com,Datadog,third,https://www.datadoghq.com/,
+static01.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+static01.nyt.com,The New York Times Company,first,https://www.nytco.com/,
+www.googletagmanager.com,Google/Alphabet,third,https://about.google/,
+a.et.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+eg.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+securepubads.g.doubleclick.net,Google/Alphabet,third,https://about.google/,
+als-svc.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+launchpad-wrapper.privacymanager.io,Sourcepoint,third,https://www.sourcepoint.com/,
+region-selector.nyti.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+vp.nyt.com,The New York Times Company,first,https://www.nytco.com/,
+rumcdn.geoedge.be,GeoEdge,third,https://www.geoedge.com/,GeoEdge may be separately owned; do not merge with IAS without verification
+warp.media.net,Media.net,third,https://www.media.net/,
+c.amazon-adsystem.com,Amazon,third,https://www.amazon.com/advertising,
+d1ykf07e75w7ss.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+samizdat-graphql.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+dd.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+sb.scorecardresearch.com,Comscore,third,https://www.comscore.com/,
+dd.nytimes.com.first-party-js.datadome.co,DataDome,third,https://datadome.co/,
+mobile.events.data.microsoft.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+ecs.office.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+config.aps.amazon-adsystem.com,Amazon,third,https://www.amazon.com/advertising,
+purr.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+a.nytimes.com,The New York Times Company,first,https://www.nytco.com/,
+pay.google.com,Google/Alphabet,third,https://about.google/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+server.events.data.microsoft.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+substrate.office.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+ocsp.digicert.com,DigiCert,third,https://www.digicert.com/,
+www.gstatic.com,Google/Alphabet,third,https://about.google/,
+static.chartbeat.com,Chartbeat,third,https://chartbeat.com/,
+a1.nyt.com,The New York Times Company,first,https://www.nytco.com/,
+cdn.brandmetrics.com,Brand Metrics,third,https://www.brandmetrics.com/,
+gum.criteo.com,Criteo,third,https://www.criteo.com/,
+d3f7zc5bbfci5.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+in-ftd-269.us5.vip.prod.criteo.com,Criteo,third,https://www.criteo.com/,
+web-banner.ads.aps.amazon-adsystem.com,Amazon,third,https://www.amazon.com/advertising,
+phx.bmtrcs.com,Brand Metrics,third,https://www.brandmetrics.com/,
+af9cc280c6cc457f5dee87c0a4a832a3.safeframe.googlesyndication.com,Google/Alphabet,third,https://about.google/,
+htlb.casalemedia.com,Index Exchange,third,https://www.indexexchange.com/privacy/index-exchange-platform-cookie-notice/,
+prebid.media.net,Media.net,third,https://www.media.net/,
+fastlane.rubiconproject.com,Magnite,third,https://www.rubiconproject.com/about-us/,
+tlx.3lift.com,TripleLift,third,https://triplelift.com/,
+rtb.openx.net,OpenX,third,https://www.openx.com/,
+tagged-by.rubiconproject.net.akadns.net,Magnite,third,https://www.rubiconproject.com/about-us/,"Attribution grouped under parent; service/legacy label: Magnite (Akamai-hosted CNAME). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+us-east-tlx.3lift.com,TripleLift,third,https://triplelift.com/,
+pnytimes.chartbeat.net,Chartbeat,third,https://chartbeat.com/,
+ad.doubleclick.net,Google/Alphabet,third,https://about.google/,
+5290727.fls.doubleclick.net,Google/Alphabet,third,https://about.google/,
+dart.l.doubleclick.net,Google/Alphabet,third,https://about.google/,
+hbxlp.media.net,Media.net,third,https://www.media.net/,
+grid-bidder.criteo.com,Criteo,third,https://www.criteo.com/,
+hbopenbid.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+dnacdn.net,Criteo,third,https://www.netify.ai/resources/domains/dnacdn.net,Criteo ownership independently established
+in-ftd-170.us5.vip.prod.criteo.com,Criteo,third,https://www.criteo.com/,
+gob-pairb-nje1.pubmnet.com,PubMatic,third,https://pubmatic.com/,
+fonts.googleapis.com,Google/Alphabet,third,https://about.google/,
+tpc.googlesyndication.com,Google/Alphabet,third,https://about.google/,
+cdn.doubleverify.com,DoubleVerify,third,https://doubleverify.com/,
+pagead2.googlesyndication.com,Google/Alphabet,third,https://about.google/,
+tag.researchnow.com,Dynata,third,https://www.dynata.com/,Attribution grouped under parent; service/legacy label: Research Now (Dynata). Brand-to-parent merger; verify current ownership
+collector.brandmetrics.com,Brand Metrics,third,https://www.brandmetrics.com/,
+a1241.dsct.akamai.net,Akamai Technologies,third,https://www.akamai.com/,
+d1d95dev3v7dza.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+adservice.google.com,Google/Alphabet,third,https://about.google/,
+tps.doubleverify.com,DoubleVerify,third,https://doubleverify.com/,
+fonts.gstatic.com,Google/Alphabet,third,https://about.google/,
+nyt-dti-prd-staticjs.storage.googleapis.com,Google/Alphabet,first,https://about.google/,Attribution grouped under parent; service/legacy label: Google/Alphabet (NYTimes asset storage). NYT-branded bucket on Google Cloud; first-party role and Google infrastructure owner
+maestro-ue1.tps.dv.tech,DoubleVerify,third,https://doubleverify.com/,
+s.amazon-adsystem.com,Amazon,third,https://www.amazon.com/advertising,
+d3dkfj7qvqdkbe.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+accounts.google.com,Google/Alphabet,third,https://about.google/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+play.google.com,Google/Alphabet,third,https://about.google/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+tpsc-ue1.doubleverify.com,DoubleVerify,third,https://doubleverify.com/,
+hbx.media.net,Media.net,third,https://www.media.net/,
+eb2.3lift.com,TripleLift,third,https://triplelift.com/,
+eus.rubiconproject.com,Magnite,third,https://www.rubiconproject.com/about-us/,
+js-sec.indexww.com,Index Exchange,third,https://www.indexexchange.com/,
+ads.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+nytimes-d.openx.net,OpenX,third,https://www.openx.com/,
+us-east-eb2.3lift.com,TripleLift,third,https://triplelift.com/,
+www.msftconnecttest.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+ssum-sec.casalemedia.com,Index Exchange,third,https://www.indexexchange.com/privacy/index-exchange-platform-cookie-notice/,
+ssp.wp.pl,Wirtualna Polska Holding,third,https://www.wp.pl/,
+match.adsrvr.org,The Trade Desk,third,https://www.thetradedesk.com/,
+dsum-sec.casalemedia.com,Index Exchange,third,https://www.indexexchange.com/privacy/index-exchange-platform-cookie-notice/,
+ups.analytics.yahoo.com,Yahoo,third,https://www.yahooinc.com/,
+cm.g.doubleclick.net,Google/Alphabet,third,https://about.google/,
+bttrack.com,Simpli.fi,third,https://simpli.fi/latest/simpli-fi-completes-acquisition-of-contextual-and-native-demand-side-platform-bidtellect,Bidtellect tracking domain; acquired by Simpli.fi in 2023.
+e6603.g.akamaiedge.net,Akamai Technologies,third,https://www.akamai.com/,
+e8960.b.akamaiedge.net,Akamai Technologies,third,https://www.akamai.com/,
+b1sync.outbrain.com,Teads,third,https://investors.teads.com/news-releases/news-release-details/outbrain-completes-change-corporate-name-teads,Attribution grouped under parent; service/legacy label: Teads (formerly Outbrain).
+ad.turn.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+cdn.indexww.com,Index Exchange,third,https://www.indexexchange.com/,
+video.nyt.com,The New York Times Company,first,https://www.nytco.com/,
+cs.media.net,Media.net,third,https://www.media.net/,
+chidc2.outbrain.org,Teads,third,https://investors.teads.com/news-releases/news-release-details/outbrain-completes-change-corporate-name-teads,Attribution grouped under parent; service/legacy label: Teads (formerly Outbrain). Teads / Outbrain legacy infrastructure
+presentation-iad2.turn.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+p.rfihub.com,Zeta Global,third,https://www.netify.ai/resources/hostnames/p.rfihub.com,Attribution grouped under parent; service/legacy label: Zeta Global (Rocket Fuel legacy).
+px.ads.linkedin.com,Microsoft,third,https://www.microsoft.com/,
+pbs.yahoo.com,Yahoo,third,https://www.yahooinc.com/,
+i.liadm.com,LiveIntent,third,https://www.liveintent.com/,
+pxl.iqm.com,IQM,third,https://www.netify.ai/resources/hostnames/pxl.iqm.com,Ambiguous corporate identity (IQM uses several domains); check registry
+sync.srv.stackadapt.com,StackAdapt,third,https://docs.chord.co/stackadapt-pixel,
+bh.contextweb.com,PulsePoint,third,https://www.pulsepoint.com/,Attribution grouped under parent; service/legacy label: ContextWeb (PulsePoint).
+x.bidswitch.net,Criteo,third,https://www.criteo.com/,
+medianet-match.dotomi.com,Publicis Groupe,third,https://www.epsilon.com/,Attribution grouped under parent; service/legacy label: Publicis Epsilon (Dotomi).
+creativecdn.com,Criteo,third,https://www.criteo.com/,Attribution to Criteo plausible; verify with vendor source
+match.deepintent.com,DeepIntent,third,https://www.deepintent.com/,
+rtb.mfadsrvr.com,Criteo,third,https://www.netify.ai/resources/hostnames/rtb.mfadsrvr.com,Attribution grouped under parent; service/legacy label: Criteo (BidSwitch).
+sync.1rx.io,Nexxen,third,https://www.netify.ai/resources/domains/1rx.io,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne). RhythmOne; corporate group ownership should be verified
+pixel-sync.sitescout.com,Basis Technologies,third,https://basis.com/,Attribution grouped under parent; service/legacy label: Basis Technologies (SiteScout). Legacy SiteScout; parent should be checked
+www.linkedin.com.cdn.cloudflare.net,Microsoft,third,https://www.linkedin.com/,"Attribution grouped under parent; service/legacy label: LinkedIn (Microsoft; Cloudflare CDN). Cloudflare DNS/CDN CNAME targets; original service may be another organization; CNAME target; may correspond to another service provider, not independent new tracker"
+edge-prebid-pbs.g03.yahoodns.net,Yahoo,third,https://www.yahooinc.com/,
+a-us-west.rfihub.com.akadns.net,Zeta Global,third,https://www.netify.ai/resources/hostnames/p.rfihub.com,"Attribution grouped under parent; service/legacy label: Zeta Global (Rocket Fuel legacy). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+bfp.global.dual.dotomi.weighted.com.akadns.net,Publicis Groupe,third,https://www.epsilon.com/,"Attribution grouped under parent; service/legacy label: Publicis Epsilon (Dotomi; Akamai-hosted CNAME). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+m.deepintent.com,DeepIntent,third,https://www.deepintent.com/,
+user-data-us-east.bidswitch.net,Criteo,third,https://www.criteo.com/,
+dorpat-stable-us-east1.pumpkin.uverse.iponweb.net,Criteo,third,https://www.criteo.com/,IPONWEB acquired by Criteo; confirm specific host
+sync-use.1rx.io,Nexxen,third,https://www.netify.ai/resources/domains/1rx.io,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne). RhythmOne; corporate group ownership should be verified
+ma2-direct-bgp.contextweb.com,PulsePoint,third,https://www.pulsepoint.com/,Attribution grouped under parent; service/legacy label: ContextWeb (PulsePoint).
+idaas-ext.cph.liveintent.com,LiveIntent,third,https://www.liveintent.com/,
+c21lg-d.media.net,Media.net,third,https://www.media.net/,
+tps-ue1.doubleverify.com,DoubleVerify,third,https://doubleverify.com/,
+e607.d.akamaiedge.net,Akamai Technologies,third,https://www.akamai.com/,
+wt.rqtrk.eu,Roq.ad,third,https://whogetsmydata.com/scan/139163,"Exact hostname associated with Roq.ad cross-device identity matching; external tracker analysis, not independently verified registration."
+sync.bfmio.com,Beachfront Media,third,https://www.netify.ai/resources/domains/bfmio.com,Beachfront Media; verify current parent group if aggregating corporate parents
+partners.tremorhub.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+rtb-csync.smartadserver.com,Equativ,third,https://help.equativ.com/use-adstxt-control-center,
+sync.outbrain.com,Teads,third,https://investors.teads.com/news-releases/news-release-details/outbrain-completes-change-corporate-name-teads,Attribution grouped under parent; service/legacy label: Teads (formerly Outbrain).
+sync.aniview.com,Aniview,third,https://www.aniview.com/,
+idsync.rlcdn.com,Publicis Groupe,third,https://www.publicisgroupe.com/en/news/press-releases/publicis-groupe-completes-liveramp-acquisition-launches-the-industry-s-first-plug-and-play-ai-growth-engine-that-clients-fully-own-and-control,Attribution grouped under parent; service/legacy label: LiveRamp (Publicis Groupe).
+image6.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+sync.taboola.com,Taboola,third,https://www.taboola.com/,
+us-u.openx.net,OpenX,third,https://www.openx.com/,
+s.ad.smaato.net,Smaato,third,https://www.smaato.com/,
+bpi.rtactivate.com,Semcasting (via RTActivate),third,https://knowledgebase.zetaglobal.com/pug/implementing-pixels,"Zeta DSP pixel guide explicitly labels bpi.rtactivate.com/tag as DXH Semcasting. This documents a service association, not independent proof of registrar ownership."
+rtactivateloadbalancer-2076579973.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+am-vip001.taboola.com,Taboola,third,https://www.taboola.com/,
+s-us-east4.ad.smaato.net,Smaato,third,https://www.smaato.com/,
+adserver-part-794439753.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+syncgcp.bfmio.com,Beachfront Media,third,https://www.netify.ai/resources/domains/bfmio.com,Beachfront Media; verify current parent group if aggregating corporate parents
+sync-sc-main-was.aniview.com,Aniview,third,https://www.aniview.com/,
+pugm-nje1.pubmnet.com,PubMatic,third,https://pubmatic.com/,
+dcs-ups.g03.yahoodns.net,Yahoo,third,https://www.yahooinc.com/,
+pixel.tapad.com,Tapad,third,https://www.tapad.com/,
+contextual.media.net,Media.net,third,https://www.media.net/,
+rtb-csync-use1.smartadserver.com,Equativ,third,https://help.equativ.com/use-adstxt-control-center,
+cms.quantserve.com,Quantcast,third,https://www.quantcast.com/,
+pixel.rubiconproject.com,Magnite,third,https://www.rubiconproject.com/about-us/,
+u.openx.net,OpenX,third,https://www.openx.com/,
+crb.kargo.com,Kargo,third,https://www.kargo.com/,
+qvdt3feo.com,StackAdapt,third,https://docs.chord.co/stackadapt-pixel,
+global.px.quantserve.com,Quantcast,third,https://www.quantcast.com/,
+pixel.rubiconproject.net.akadns.net,Magnite,third,https://www.rubiconproject.com/about-us/,"Attribution grouped under parent; service/legacy label: Magnite (Akamai-hosted CNAME). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+sync.targeting.unrulymedia.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+match.prod.bidr.io,Comcast (FreeWheel),third,https://www.freewheel.com/about/,"Beeswax service under FreeWheel, a Comcast company."
+www.temu.com,PDD Holdings (Temu),third,https://www.temu.com/,Attribution grouped under parent; service/legacy label: Temu (PDD Holdings).
+cm.ctnsnet.com,Publicis Groupe,third,https://whogetsmydata.com/scan/130060,Attribution grouped under parent; service/legacy label: Publicis Epsilon (Conversant).
+trace.mediago.io,Mediago,third,https://www.mediago.io/,
+sync.mathtag.com,Infillion,third,https://whogetsmydata.com/tracker/mediamath,"Attribution grouped under parent; service/legacy label: Infillion (MediaMath). Legacy MediaMath; ownership changed, verify current operator"
+pixel.ord-iad.mathtag.com,Infillion,third,https://whogetsmydata.com/tracker/mediamath,"Attribution grouped under parent; service/legacy label: Infillion (MediaMath). Legacy MediaMath; ownership changed, verify current operator"
+gw-cp-us-isp.temu.com,PDD Holdings (Temu),third,https://www.temu.com/,Attribution grouped under parent; service/legacy label: Temu (PDD Holdings).
+token.rubiconproject.com,Magnite,third,https://www.rubiconproject.com/about-us/,
+dsum.casalemedia.com,Index Exchange,third,https://www.indexexchange.com/privacy/index-exchange-platform-cookie-notice/,
+he.lijit.com,Sovrn,third,https://knowledge.sovrn.com/kb/can-i-remove-the-lijit-com-lines-from-my-ads-txt-file,
+thrtle.com,Throtle,third,https://www.throtle.io/,
+pippio.com,Publicis Groupe,third,https://www.publicisgroupe.com/en/news/press-releases/publicis-groupe-completes-liveramp-acquisition-launches-the-industry-s-first-plug-and-play-ai-growth-engine-that-clients-fully-own-and-control,Attribution grouped under parent; service/legacy label: LiveRamp (Publicis Groupe).
+he.aws.lijit.com,Sovrn,third,https://knowledge.sovrn.com/kb/can-i-remove-the-lijit-com-lines-from-my-ads-txt-file,
+simage2.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+ut.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+nje1pugpairb.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+ow-nje1.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+aa.agkn.com,TransUnion,third,https://www.outbrain.com/help/wp-content/uploads/2021/05/May-2021-Outbrain-Approved-Tracking-Vendors-List.pdf,Attribution grouped under parent; service/legacy label: Neustar (TransUnion). Legacy Neustar designation; confirm current operator
+aax-eu.amazon-adsystem.com,Amazon,third,https://www.amazon.com/advertising,
+id.rlcdn.com,Publicis Groupe,third,https://www.publicisgroupe.com/en/news/press-releases/publicis-groupe-completes-liveramp-acquisition-launches-the-industry-s-first-plug-and-play-ai-growth-engine-that-clients-fully-own-and-control,Attribution grouped under parent; service/legacy label: LiveRamp (Publicis Groupe).
+d20qwf0wrdtevy.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+d84f81b5unxi1.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+capi.connatix.com,Connatix,third,https://www.connatix.com/,
+sync.springserve.com,Magnite,third,https://www.magnite.com/press/next-generation-of-springserve/,SpringServe acquired by Magnite.
+ag.gbc.criteo.com,Criteo,third,https://www.criteo.com/,
+gem.gbc.criteo.com,Criteo,third,https://www.criteo.com/,
+capi.connatix.com.cdn.cloudflare.net,Connatix,third,https://www.connatix.com/,"Attribution grouped under parent; service/legacy label: Connatix (Cloudflare CDN). Cloudflare DNS/CDN CNAME targets; original service may be another organization; CNAME target; may correspond to another service provider, not independent new tracker"
+gbc1.us5.us.criteo.com,Criteo,third,https://www.criteo.com/,
+gbc0.us5.us.criteo.com,Criteo,third,https://www.criteo.com/,
+sync.a-mo.net,AdaptMX,third,https://www.netify.ai/resources/hostnames/sync.a-mo.net,Attribution grouped under parent; service/legacy label: AdaptMX (Monet Engine).
+ce.lijit.com,Sovrn,third,https://knowledge.sovrn.com/kb/can-i-remove-the-lijit-com-lines-from-my-ads-txt-file,
+i6.liadm.com,LiveIntent,third,https://www.liveintent.com/,
+um.simpli.fi,Simpli.fi,third,https://simpli.fi/,
+dis.criteo.com,Criteo,third,https://www.criteo.com/,
+dpm.demdex.net,Adobe,third,https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/reference/demdex-calls,
+ash-prebid.a-mx.net,AdaptMX,third,https://www.netify.ai/resources/hostnames/sync.a-mo.net,Attribution grouped under parent; service/legacy label: AdaptMX (Monet Engine).
+haproxy-us-east-1.adv.lijit.com,Sovrn,third,https://knowledge.sovrn.com/kb/can-i-remove-the-lijit-com-lines-from-my-ads-txt-file,
+idaas6.cph.liveintent.com,LiveIntent,third,https://www.liveintent.com/,
+in-ftd-275.us5.vip.prod.criteo.com,Criteo,third,https://www.criteo.com/,
+dcs-public-edge-va6-158015560.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+image2.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+image4.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+spug-vac.pubmnet.com,PubMatic,third,https://pubmatic.com/,
+media-net-cookie-sync.claritas.com,Claritas,third,https://claritas.com/,
+k8s-audience-9ed4d2163c-453494701.us-west-2.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+secure.adnxs.com,Microsoft,third,https://about.ads.microsoft.com/,Attribution grouped under parent; service/legacy label: Microsoft (Xandr).
+cs.admanmedia.com,Adman Media,third,https://www.admanmedia.com/,
+tr.blismedia.com,Blis,third,https://blis.com/,
+t.adx.opera.com,Opera,third,https://www.opera.com/,
+trace.us.rtbwise.com,SparkV International (RTBWise),third,https://www.whogetsmydata.com/tracker/rtbwise,"Exact hostname identified as RTBWise, operated by SparkV International. Attribution not independently established"
+go.mediagotechnology.com,Mediago,third,https://www.mediago.io/,
+ib.anycast.adnxs.com,Microsoft,third,https://about.ads.microsoft.com/,Attribution grouped under parent; service/legacy label: Microsoft (Xandr).
+outspot2-ams.adx.opera.com,Opera,third,https://www.opera.com/,
+cms.analytics.yahoo.com,Yahoo,third,https://www.yahooinc.com/,
+c1.adform.net,Adform,third,https://site.adform.com/,
+user-sync.fwmrm.net,Comcast (FreeWheel),third,https://www.freewheel.com/,Attribution grouped under parent; service/legacy label: FreeWheel (Comcast).
+pubmatic-match.dotomi.com,Publicis Groupe,third,https://www.epsilon.com/,Attribution grouped under parent; service/legacy label: Publicis Epsilon (Dotomi).
+pixel.onaudience.com,Cloud Technologies,third,https://onaudience.com/privacy-policy/,Attribution grouped under parent; service/legacy label: OnAudience (Cloud Technologies).
+uipglob.semasio.net,Samba (Semasio),third,https://samba.com/newsroom/samba-tv-announces-acquisition-of-semasio-strengthening-its-position-in-contextual-targeting,Semasio acquired by Samba TV in October 2024; service operated under the Semasio name.
+simage4.pubmatic.com,PubMatic,third,https://pubmatic.com/,
+track.adformnet.akadns.net,Adform,third,https://site.adform.com/,"Attribution grouped under parent; service/legacy label: Adform (Akamai-hosted CNAME). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+sfxnaeda.fwgtm.akadns.net,Comcast (FreeWheel),third,https://www.freewheel.com/,"Attribution grouped under parent; service/legacy label: FreeWheel (Comcast; Akamai-hosted CNAME). Akamai-hosted CNAME target; first/third relation must follow delegated customer; CNAME target; may correspond to another service provider, not independent new tracker"
+uipus.semasio.net,Samba (Semasio),third,https://samba.com/newsroom/samba-tv-announces-acquisition-of-semasio-strengthening-its-position-in-contextual-targeting,Semasio acquired by Samba TV in October 2024; service operated under the Semasio name.
+ssp-sync.criteo.com,Criteo,third,https://www.criteo.com/,
+wp.pl,Wirtualna Polska Holding,third,https://www.wp.pl/,
+ipv6.msftconnecttest.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+in-ftd-104.us5.vip.prod.criteo.com,Criteo,third,https://www.criteo.com/,
+target.digitalaudience.io,digitalAudience,third,https://whogetsmydata.com/tracker/digitalaudience,Attribution not independently established
+da-pro-ecslo-7lynwoceilks-2110325008.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+sg.semasio.net,Samba (Semasio),third,https://samba.com/newsroom/samba-tv-announces-acquisition-of-semasio-strengthening-its-position-in-contextual-targeting,Semasio acquired by Samba TV in October 2024; service operated under the Semasio name.
+su.semasio.net,Samba (Semasio),third,https://samba.com/newsroom/samba-tv-announces-acquisition-of-semasio-strengthening-its-position-in-contextual-targeting,Semasio acquired by Samba TV in October 2024; service operated under the Semasio name.
+status.rapidssl.com,DigiCert,third,https://www.digicert.com/,
+bidberry.net,BidBerry,third,https://www.financemagnates.com/cookies/,Cookie disclosures associate domain with BidBerry; corporate group unconfirmed. Attribution not independently established
+ib.adnxs.com,Microsoft,third,https://about.ads.microsoft.com/,Attribution grouped under parent; service/legacy label: Microsoft (Xandr).
+sync.crwdcntrl.net,Lotame,third,https://www.netify.ai/resources/domains/crwdcntrl.net,
+edge-bcp-lb-stack-bcp-lb-1951528953.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+www.wp.pl,Wirtualna Polska Holding,third,https://www.wp.pl/,
+t.oa.opera.com,Opera,third,https://www.opera.com/,
+d.turn.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+audiencepixelservice-iad1.turn.com,Nexxen,third,https://www.nexxen.com/,Attribution grouped under parent; service/legacy label: Nexxen (formerly Tremor/Amobee/RhythmOne).
+onetag-sys.com,OneTag,third,https://onetag.com/,
+ep1.adtrafficquality.google,Google/Alphabet,third,https://about.google/,
+platform.iteratehq.com,Iterate,third,https://www.iteratehq.com/,
+dns.msftncsi.com,Microsoft,third,https://www.microsoft.com/,may be unrelated browser/OS background DNS; cannot attribute to NYTimes from capture alone
+rtd-tm.everesttech.net,Adobe,third,https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/reference/demdex-calls,
+sync.ipredictive.com,Viant,third,https://www.netify.ai/resources/domains/ipredictive.com,Attribution grouped under parent; service/legacy label: Viant (Adelphic). Attribution not independently established
+sync-tm.everesttech.net,Adobe,third,https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/reference/demdex-calls,
+beacon.lynx.cognitivlabs.com,Cognitiv,third,https://cognitiv.ai/,
+rtb.adentifi.com,Cadent,third,https://novacapcorp.com/news/closing-of-the-privatization-of-adtheorent-by-cadent/,AdTheorent service grouped under parent Cadent after 2024 acquisition; underlying endpoint attributed via service-domain association.
+sync.p7cloud.net,ArcSpan,third,https://whogetsmydata.com/scan/127975,Exact hostname identified as ArcSpan; ownership confirmation from third-party tracker index.
+ep2.adtrafficquality.google,Google/Alphabet,third,https://about.google/,
+h2.shared.global.fastly.net,Fastly,third,https://www.fastly.com/,Fastly CDN; NYTimes map prefix strongly suggests first-party NYTimes content
+lynx-prod-beacon-alb-498367235.us-east-1.elb.amazonaws.com,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (ELB infrastructure; tenant unknown). AWS load balancers; underlying service tenant cannot be identified from hostname alone; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+wins.rtb.cadent.app,Cadent,third,https://cadent.com/,
+d1m95odpb3fzas.cloudfront.net,Amazon,third,https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html,Attribution grouped under parent; service/legacy label: Amazon Web Services (CloudFront/ELB). CloudFront is Amazon-owned infrastructure; each distribution customer may differ; Unknown CloudFront/ELB customer; do not infer direct NYTimes ownership from timing alone
+iteratehq.com,Iterate,third,https://www.iteratehq.com/,
